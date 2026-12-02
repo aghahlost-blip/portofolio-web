@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaenal — Web Developer Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans (Utama) & JetBrains Mono (Teks Kecil Estetis) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS Terpisah -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="bg-pattern text-zinc-200 antialiased selection:bg-emerald-400/30 selection:text-emerald-200">
+
+  <!-- =====================================================================
+       FLOATING NAVBAR
+       ===================================================================== -->
+  <header class="fixed top-5 inset-x-0 z-50 px-4">
+    <nav
+      class="max-w-2xl mx-auto bg-zinc-900/80 backdrop-blur-md border border-zinc-800/90 rounded-full px-5 py-2.5 flex items-center justify-between shadow-xl shadow-black/40">
+      <!-- Brand / Nama -->
+      <a href="#home" class="flex items-center gap-2.5 font-semibold text-sm text-white tracking-tight pl-1">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span>Zaenal</span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <ul class="hidden sm:flex items-center gap-1 font-aesthetic text-xs text-zinc-400">
+        <li><a href="#home" class="nav-pill">Home</a></li>
+        <li><a href="#about" class="nav-pill">About</a></li>
+        <li><a href="#projects" class="nav-pill">Projects</a></li>
+        <li><a href="#contact" class="nav-pill">Contact</a></li>
+      </ul>
+
+      <!-- Tombol Menu Mobile -->
+      <button id="menu-btn" class="sm:hidden text-zinc-400 hover:text-white p-1.5 focus:outline-none"
+        aria-label="Toggle Menu">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobile-menu"
+      class="hidden sm:hidden max-w-2xl mx-auto mt-2 bg-zinc-900/95 backdrop-blur-md border border-zinc-800 rounded-2xl p-4 text-center space-y-2 font-aesthetic text-xs text-zinc-300 shadow-xl">
+      <a href="#home" class="block py-2 rounded-lg hover:bg-emerald-500/10 hover:text-emerald-300 transition">Home</a>
+      <a href="#about" class="block py-2 rounded-lg hover:bg-emerald-500/10 hover:text-emerald-300 transition">About</a>
+      <a href="#projects"
+        class="block py-2 rounded-lg hover:bg-emerald-500/10 hover:text-emerald-300 transition">Projects</a>
+      <a href="#contact"
+        class="block py-2 rounded-lg hover:bg-emerald-500/10 hover:text-emerald-300 transition">Contact</a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6">
+
+    <!-- =====================================================================
+         HERO SECTION
+         ===================================================================== -->
+    <section id="home" class="pt-44 pb-28 text-center flex flex-col items-center">
+      <!-- Status Badge: Ubah "Online" menjadi "Offline" jika sedang tidak aktif -->
+      <div
+        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/90 border border-zinc-800 font-aesthetic text-[11px] text-zinc-300 mb-7">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+        </span>
+        <span>Online</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-6xl font-bold text-white tracking-tight leading-tight max-w-3xl">
+        Halo, saya <span class="text-emerald-400">Zaenal</span>
+      </h1>
+
+      <p class="mt-6 text-sm sm:text-base text-zinc-400 max-w-xl leading-relaxed">
+        Mahasiswa Informatika yang berfokus pada Full-Stack Web Development. Dengan Antusiasme membangun aplikasi web
+        yang
+        fungsional serta terus memperluas pengalaman melalui proyek nyata dan peluang magang</p>
+    </section>
+
+    <!-- =====================================================================
+         ABOUT ME SECTION (PARAGRAF DI ATAS, BADGE TOOLS KECIL DI BAWAH)
+         ===================================================================== -->
+    <section id="about" class="py-20 border-t border-zinc-800/70 reveal">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+          About <span class="text-emerald-400">Me.</span>
+        </h2>
+
+        <!-- 1. Kartu Paragraf Deskripsi (Posisi di Atas) -->
+        <div class="mt-6 bg-[#111318] border border-[#222630] rounded-2xl p-6 sm:p-8 shadow-xl">
+          <p class="text-zinc-200 leading-relaxed text-base sm:text-lg">
+            Halo, saya Muhammad Zaenal Abidin, mahasiswa Informatika yang berfokus pada pengembangan web
+            Full-Stack.</p>
+          <p class="mt-4 text-zinc-400 leading-relaxed text-sm sm:text-base">
+            Sebagai mahasiswa, saya terus memperluas jam terbang, saya aktif menerapkan ilmu perkuliahan ke dalam
+            berbagai studi kasus—mulai dari membangun proyek-proyek web yang ada di bawah ini. Saya percaya cara terbaik
+            untuk mengasah kemampuan pemrograman adalah dengan menciptakan solusi nyata bagi permasalahan operasional
+            sehari-hari, disertai kemauan kuat untuk terus belajar.
+          </p>
+        </div>
+
+        <!-- 2. Grid 4 Kartu Tools Kompak (Posisi di Bawah Paragraf) -->
+        <div class="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <!-- Tool 1: HTML & CSS -->
+          <div class="tool-card tool-html rounded-xl px-3.5 py-3 flex items-center gap-3 cursor-default">
+            <div
+              class="w-8 h-8 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-orange-400" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M4.136 3.012h15.729l-1.431 16.15-6.451 1.826-6.414-1.826-1.433-16.15zm5.266 7.302-.173-2.035 7.533.002.173-1.963-9.87-.002.522 5.998h6.835l-.243 2.566-2.179.602-2.214-.605-.141-1.58H7.691l.247 3.123L12 17.506l4.028-1.08.558-6.111H9.402v-.001z" />
+              </svg>
+            </div>
+            <span class="font-aesthetic text-[11px] font-medium text-zinc-300">HTML &amp; CSS</span>
+          </div>
+
+          <!-- Tool 2: Tailwind -->
+          <div class="tool-card tool-tailwind rounded-xl px-3.5 py-3 flex items-center gap-3 cursor-default">
+            <div
+              class="w-8 h-8 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-sky-400" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z" />
+              </svg>
+            </div>
+            <span class="font-aesthetic text-[11px] font-medium text-zinc-300">TAILWIND</span>
+          </div>
+
+          <!-- Tool 3: JavaScript -->
+          <div class="tool-card tool-js rounded-xl px-3.5 py-3 flex items-center gap-3 cursor-default">
+            <div
+              class="w-8 h-8 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-yellow-400" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M3 3h18v18H3V3zm13.525 13.707c-.131-.821-.666-1.511-2.252-2.155-.552-.259-1.165-.438-1.349-.854-.068-.248-.078-.382-.034-.529.113-.484.687-.629 1.137-.495.293.09.563.315.732.676.775-.507.775-.507 1.316-.844-.203-.314-.304-.451-.439-.586-.473-.528-1.103-.798-2.126-.775l-.528.067c-.507.124-.991.395-1.283.754-.855.968-.608 2.655.427 3.354 1.023.765 2.521.933 2.712 1.653.18.878-.652 1.159-1.475 1.058-.607-.136-.945-.439-1.316-1.002l-1.372.788c.157.359.337.517.607.832 1.305 1.316 4.568 1.249 5.153-.754.021-.067.18-.528.056-1.237l.034.049zm-6.737-5.434H8.062c0 1.49-.008 2.969-.008 4.459 0 .945.049 1.812-.106 2.082-.255.529-.918.462-1.219.359-.304-.146-.462-.359-.641-.663-.049-.085-.086-.153-.097-.158l-1.373.844c.225.473.563.889.991 1.148.641.383 1.508.507 2.408.304.585-.169 1.092-.518 1.351-1.058.382-.709.304-1.576.304-2.532.011-1.558 0-3.116 0-4.685z" />
+              </svg>
+            </div>
+            <span class="font-aesthetic text-[11px] font-medium text-zinc-300">JAVASCRIPT</span>
+          </div>
+
+          <!-- Tool 4: MySQL -->
+          <div class="tool-card tool-mysql rounded-xl px-3.5 py-3 flex items-center gap-3 cursor-default">
+            <div
+              class="w-8 h-8 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" stroke-width="1.8"
+                viewBox="0 0 24 24">
+                <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                <path d="M4 5v6c0 1.657 3.582 3 8 3s8-1.343 8-3V5"></path>
+                <path d="M4 11v6c0 1.657 3.582 3 8 3s8-1.343 8-3v-6"></path>
+              </svg>
+            </div>
+            <span class="font-aesthetic text-[11px] font-medium text-zinc-300">MYSQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PROJECTS SECTION (CAPTION BARU, SLOT GAMBAR SENDIRI & LINK REPO BENAR)
+         ===================================================================== -->
+    <section id="projects" class="py-20 border-t border-zinc-800/70 reveal">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+            Projects<span class="text-emerald-400">.</span>
+          </h2>
+          <p class="font-aesthetic text-xs text-zinc-400 mt-2">
+            Beberapa projek saya
+          </p>
+        </div>
+        <a href="https://github.com/aghahlost-blip" target="_blank" rel="noopener noreferrer"
+          class="font-aesthetic text-xs text-emerald-400 hover:text-emerald-300 transition inline-flex items-center gap-1.5">
+          <span>Lihat semua di GitHub</span>
+          <span>&rarr;</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+
+        <!-- KARTU PROYEK 1: INVENTARIS TOKO -->
+        <article
+          class="group bg-[#111318] border border-[#222630] hover:border-emerald-500/40 rounded-2xl overflow-hidden transition flex flex-col justify-between shadow-lg">
+          <div>
+            <!-- LOKASI GAMBAR 1: Taruh file gambar kamu di folder images/ dengan nama inventaris-toko.png -->
+            <div
+              class="relative aspect-video w-full bg-zinc-900/90 overflow-hidden border-b border-[#222630] flex items-center justify-center">
+              <img src="images/inventaris-toko.png" alt="Preview Aplikasi Inventaris Toko"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+              <!-- Tampilan sementara jika gambar belum dimasukkan ke folder images/ -->
+              <div style="display:none;" class="flex-col items-center justify-center text-center p-6 text-zinc-500">
+                <svg class="w-8 h-8 mb-2 text-zinc-600" fill="none" stroke="currentColor" stroke-width="1.5"
+                  viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+                </svg>
+                <span class="font-aesthetic text-[11px] text-zinc-400">images/inventaris-toko.png</span>
+              </div>
+            </div>
+
+            <!-- Konten Judul & Deskripsi -->
+            <div class="p-6 pb-4">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="text-xl font-bold text-white group-hover:text-emerald-300 transition">
+                  Inventaris Toko
+                </h3>
+                <a href="https://github.com/aghahlost-blip/Inventaris-toko" target="_blank" rel="noopener noreferrer"
+                  aria-label="Buka Repositori Inventaris Toko"
+                  class="w-9 h-9 rounded-full border border-zinc-800 bg-zinc-900/80 flex items-center justify-center text-zinc-300 group-hover:border-emerald-500/50 group-hover:text-emerald-300 transition shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+
+              <p class="mt-3 text-sm text-zinc-400 leading-relaxed">
+                Aplikasi web untuk membantu pengelolaan stok barang di toko. Dilengkapi dengan fitur pencatatan barang
+                masuk dan keluar, pemantauan produk yang stoknya menipis, penghitungan nilai modal stok, serta laporan
+                transaksi secara rapi.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bagian Bawah Kartu: Tech Stack Badges & Link Repositori -->
+          <div class="px-6 pb-6 pt-2">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span
+                class="font-aesthetic text-[11px] px-3 py-1 rounded-lg bg-[#171a21] border border-zinc-800 text-zinc-300">PHP
+                Native</span>
+              <span
+                class="font-aesthetic text-[11px] px-3 py-1 rounded-lg bg-[#171a21] border border-zinc-800 text-zinc-300">MySQL</span>
+              <span
+                class="font-aesthetic text-[11px] px-3 py-1 rounded-lg bg-[#171a21] border border-zinc-800 text-zinc-300">Tailwind</span>
+            </div>
+
+            <div class="pt-3.5 border-t border-zinc-800/80">
+              <a href="https://github.com/aghahlost-blip/Inventaris-toko" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 font-aesthetic text-xs text-zinc-300 hover:text-emerald-400 transition">
+                <span>Lihat Repositori</span>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- KARTU PROYEK 2: BOOKING LAPANGAN -->
+        <article
+          class="group bg-[#111318] border border-[#222630] hover:border-emerald-500/40 rounded-2xl overflow-hidden transition flex flex-col justify-between shadow-lg">
+          <div>
+            <!-- LOKASI GAMBAR 2: Taruh file gambar kamu di folder images/ dengan nama booking-lapangan.jpg -->
+            <div
+              class="relative aspect-video w-full bg-zinc-900/90 overflow-hidden border-b border-[#222630] flex items-center justify-center">
+              <img src="images/booking-lapangan.png" alt="Preview Aplikasi Booking Lapangan"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+              <!-- Tampilan sementara jika gambar belum dimasukkan ke folder images/ -->
+              <div style="display:none;" class="flex-col items-center justify-center text-center p-6 text-zinc-500">
+                <svg class="w-8 h-8 mb-2 text-zinc-600" fill="none" stroke="currentColor" stroke-width="1.5"
+                  viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+                </svg>
+                <span class="font-aesthetic text-[11px] text-zinc-400">images/booking-lapangan.jpg</span>
+              </div>
+            </div>
+
+            <!-- Konten Judul & Deskripsi -->
+            <div class="p-6 pb-4">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="text-xl font-bold text-white group-hover:text-emerald-300 transition">
+                  Booking Lapangan
+                </h3>
+                <a href="https://github.com/aghahlost-blip/booking-lapangan" target="_blank" rel="noopener noreferrer"
+                  aria-label="Buka Repositori Booking Lapangan"
+                  class="w-9 h-9 rounded-full border border-zinc-800 bg-zinc-900/80 flex items-center justify-center text-zinc-300 group-hover:border-emerald-500/50 group-hover:text-emerald-300 transition shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+
+              <p class="mt-3 text-sm text-zinc-400 leading-relaxed">
+                Aplikasi pemesanan lapangan bola secara online. Pengguna dapat mengecek jadwal kosong secara langsung
+                agar tidak bentrok, mendapatkan potongan harga otomatis untuk durasi sewa tertentu, serta melakukan
+                pembayaran uang muka (DP) dan pengecekan e-tiket.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bagian Bawah Kartu: Tech Stack Badges & Link Repositori -->
+          <div class="px-6 pb-6 pt-2">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span
+                class="font-aesthetic text-[11px] px-3 py-1 rounded-lg bg-[#171a21] border border-zinc-800 text-zinc-300">Laravel</span>
+              <span
+                class="font-aesthetic text-[11px] px-3 py-1 rounded-lg bg-[#171a21] border border-zinc-800 text-zinc-300">MySQL</span>
+              <span
+                class="font-aesthetic text-[11px] px-3 py-1 rounded-lg bg-[#171a21] border border-zinc-800 text-zinc-300">Tailwind</span>
+            </div>
+
+            <div class="pt-3.5 border-t border-zinc-800/80">
+              <a href="https://github.com/aghahlost-blip/booking-lapangan" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 font-aesthetic text-xs text-zinc-300 hover:text-emerald-400 transition">
+                <span>Lihat Repositori</span>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CONTACT SECTION
+         ===================================================================== -->
+    <section id="contact" class="py-20 border-t border-zinc-800/70 reveal">
+      <div class="bg-[#111318] border border-[#222630] rounded-3xl p-8 sm:p-12 grid grid-cols-1 md:grid-cols-2 gap-10">
+        <!-- Info Kontak Kiri -->
+        <div class="flex flex-col justify-between">
+          <div>
+            <h2 class="text-3xl font-bold text-white tracking-tight">
+              Let's <span class="text-emerald-400">Connect.</span>
+            </h2>
+            <p class="mt-3 text-sm text-zinc-400 leading-relaxed">
+              Ingin sekadar berdiskusi atau menghubungi? Saya selalu terbuka untuk kesempatan baru seperti magang dan
+              menambah pengalaman.
+            </p>
+
+            <!-- Email -->
+            <div class="mt-7 flex items-center gap-3 font-aesthetic text-xs text-zinc-300">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              aghahlost@gmail.com
+              </a>
+            </div>
+
+            <!-- Link GitHub & Instagram -->
+            <div class="mt-5 flex flex-wrap items-center gap-3">
+              <a href="https://github.com/aghahlost-blip" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-zinc-900 hover:bg-emerald-500/10 border border-zinc-800 hover:border-emerald-500/40 font-aesthetic text-xs text-zinc-300 hover:text-emerald-300 transition">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a href="https://www.instagram.com/beedddd_/" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-zinc-900 hover:bg-emerald-500/10 border border-zinc-800 hover:border-emerald-500/40 font-aesthetic text-xs text-zinc-300 hover:text-emerald-300 transition">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+                <span>Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Kontak Kanan -->
+        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+          <input type="hidden" name="access_key" value="3d9a07f5-2111-40bd-bfe6-f466568d3f8a" />
+          <input type="hidden" name="subject" value="Pesan Baru dari Website Portofolio" />
+
+          <input type="text" name="name" placeholder="Nama Anda" required
+            class="w-full px-4 py-3 rounded-xl bg-zinc-950/90 border border-zinc-800 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500/60 transition" />
+          <input type="email" name="email" placeholder="Alamat Email" required
+            class="w-full px-4 py-3 rounded-xl bg-zinc-950/90 border border-zinc-800 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500/60 transition" />
+          <textarea name="message" rows="3" placeholder="Tulis pesan Anda..." required
+            class="w-full px-4 py-3 rounded-xl bg-zinc-950/90 border border-zinc-800 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500/60 transition"></textarea>
+          <button type="submit" id="submit-btn"
+            class="w-full py-3 rounded-xl bg-emerald-500/90 hover:bg-emerald-400 text-zinc-950 font-semibold text-sm transition cursor-pointer shadow-lg shadow-emerald-500/10">
+            Kirim Pesan
+          </button>
+          <p id="form-status" class="font-aesthetic text-[11px] text-emerald-400 hidden"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="border-t border-zinc-800/70 py-8 text-center font-aesthetic text-xs text-zinc-500">
+    <p>&copy; 2026 Zaenal</p>
+  </footer>
+
+  <!-- Custom JavaScript Terpisah -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
